@@ -3,6 +3,7 @@ const {
   read,
   loginUser,
   forgetPass,
+  verifyOtp,
 } = require("../controller/authController");
 
 const express = require("express");
@@ -12,5 +13,6 @@ router.route("/").get(read);
 router.route("/register").post(registerUser);
 router.route("/login").post(loginUser);
 router.route("/forget").post(forgetPass);
+router.route("/verifyotp").post(verifyOtp);
 
 module.exports = router;
