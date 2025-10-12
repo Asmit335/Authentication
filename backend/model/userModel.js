@@ -11,7 +11,13 @@ const userSchema = mongoose.Schema({
   },
   confirmPassword: {
     type: String,
-    required: true,
+    // required: true,
+  },
+  role: {
+    type: String,
+    enum: ["admin", "customer"],
+    default: "admin",
+    // required: true,
   },
   otp: {
     type: Number,
